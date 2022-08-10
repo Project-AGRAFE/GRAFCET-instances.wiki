@@ -1,5 +1,7 @@
+# Description
 Specification of the control code proposed by Schumacher [1] for an industrial plant for quality control of electromechanical parts.
 
+# Files
 Repository contains two versions of the specification:
 * Original specification proposed by Schumacher et al. [1]: [Folder](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacher) and [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacher/plantSchumacherDiagram.svg)
 * Verified and updated specification from [1]: [Folder](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacherVerified),  [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacherVerified/plantSchumacherDiagram.svg) and [generated control code](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacherVerified/Generated%20ST%20Code)

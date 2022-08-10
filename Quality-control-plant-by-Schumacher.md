@@ -3,8 +3,8 @@ Specification of the control code proposed by Schumacher [1] for an industrial p
 
 # Files
 Repository contains two versions of the specification:
-* Original specification proposed by Schumacher et al. [1]: [Folder](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacher) and [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacher/plantSchumacherDiagram.svg)
-* Verified and updated specification from [1]: [Folder](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacherVerified),  [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacherVerified/plantSchumacherDiagram.svg) and [generated control code](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacherVerified/Generated%20ST%20Code)
+* Original specification proposed by Schumacher et al. [1]: [.grafcet-File](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacher/plant.grafcet) (XMI-format) and [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacher/plantSchumacherDiagram.svg)
+* Verified and updated specification from [1]: [.grafcet-File](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacherVerified/plant.grafcet) ([XMI](https://www.omg.org/spec/XMI)-format),  [visual representation](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacherVerified/plantSchumacherDiagram.svg) and [generated control code](https://github.com/Project-AGRAFE/GRAFCET-instances/blob/main/qualityControlPlantSchumacherVerified/Generated%20ST%20Code/plant_PLCOpen.xml) ([PLCopenXML](https://plcopen.org/system/files/downloads/tc6_xml_v201_technical_doc.pdf)-format)
 
 # Visual representation
 ## Original specification

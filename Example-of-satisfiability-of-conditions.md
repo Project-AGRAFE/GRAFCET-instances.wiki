@@ -9,7 +9,9 @@ Example Grafcet showing specific properties regarding the satisfiabiliy of trans
 ![](https://raw.githubusercontent.com/Project-AGRAFE/GRAFCET-instances/2107a576a2b4480cf3104735409926526a72707e/satisfiabilityOfConditions/satisfiabilityOfConditions.svg)
 
 # Properties
-_tbd_
+
+|  Transition | :-: | tbd |
+| Satisfiable ? | :-: | tbd |
 
 # References
 [1] J. Hellinger: Formal verification of GRAFCET specifications using formalization of satisfiability problems to identify design faults, Master-Thesis, Helmut‐Schmidt‐Universität, Hamburg. Institut für Automatisierungstechnik. 2022

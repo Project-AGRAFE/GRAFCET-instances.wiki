@@ -10,8 +10,9 @@ Example Grafcet showing specific properties regarding the satisfiabiliy of trans
 
 # Properties
 
-|  Transition | :-: | tbd |
-| Satisfiable ? | :-: | tbd |
-
+|  Transition | Satisfiable ? |
+|  :-:| :-: |
+|t1|Yes|
+ 
 # References
 [1] J. Hellinger: Formal verification of GRAFCET specifications using formalization of satisfiability problems to identify design faults, Master-Thesis, Helmut‐Schmidt‐Universität, Hamburg. Institut für Automatisierungstechnik. 2022

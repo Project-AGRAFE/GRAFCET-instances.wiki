@@ -1,3 +1,5 @@
+[Original specification of the control part](https://github.com/Project-AGRAFE/GRAFCET-instances/wiki/Quality-control-plant-by-Schumacher) was modified, to test the verification approaches of static analysis and model checking. 
+The referenced GRAFCET model instances as .grafcet files can be found [here](https://github.com/Project-AGRAFE/GRAFCET-instances/tree/main/qualityControlPlantSchumacherFaulty).
 
 ## plant_faultyCondition1  
 - Modification: Description: t307 changed to ... K3 == 0  
